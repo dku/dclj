@@ -7,6 +7,25 @@ compared with resending the whole value?
 Design documents: `SPEC.md` (dclj/1 block format, head TLV schema, FLIC index,
 placement vectors) and `NAMING.md` (name grammar, resolution flows, FLIC fit).
 
+## Two-writer merge demo (recorded)
+
+![Two-writer merge demo](demo/merge.gif)
+
+Two Clojure writers update the same 10,000-entry map concurrently over NDN
+(one conflicting update on `:k5000`), and a merging reader verifies both
+signed histories and merges them deterministically (w2 wins on conflict).
+The recording is a replay of the live demo logs; the stage banners are the
+only choreography. Re-record with:
+
+```sh
+asciinema rec --overwrite -s "110x30" -c "bash demo/cinema.sh" demo/merge.cast
+agg --theme monokai --font-size 15 --speed 1.4 --cols 110 --rows 30 \
+  demo/merge.cast demo/merge.gif
+```
+
+Run it live (no recording): `bash demo/merge.sh`, then
+`tail -f merge-w1.log merge-w2.log merge-reader.log`. See `demo/SYNC.md`.
+
 ## Transport demo
 
 Serves the 262k-entry demo value over NDNd and reads one key:
