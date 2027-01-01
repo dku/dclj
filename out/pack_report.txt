@@ -1,0 +1,100 @@
+map-262k: blocks=62654 flat=6.44 MB changed=5
+  T=  1.0 kB pages= 33816 mean=   252 B p95=   410 B max=  1.1 kB cold_req= 33816 cold= 8.52 MB upd_req= 5 upd=  3.5 kB amp=1.0x
+  T=  2.0 kB pages= 28115 mean=   297 B p95=   433 B max=  2.0 kB cold_req= 28115 cold= 8.36 MB upd_req= 5 upd=  4.4 kB amp=1.3x
+  T=  4.1 kB pages= 17657 mean=   457 B p95=  4.0 kB max=  4.1 kB cold_req= 17657 cold= 8.07 MB upd_req= 4 upd=  6.2 kB amp=1.8x
+  T=  8.2 kB pages=  1076 mean=  7.1 kB p95=  8.1 kB max=  8.2 kB cold_req=  1076 cold= 7.60 MB upd_req= 4 upd= 16.6 kB amp=4.8x
+  T= 16.4 kB pages=   994 mean=  7.6 kB p95=  8.3 kB max= 16.4 kB cold_req=   994 cold= 7.60 MB upd_req= 4 upd= 24.7 kB amp=7.1x
+  T= 32.8 kB pages=   930 mean=  8.2 kB p95=  8.3 kB max= 32.0 kB cold_req=   930 cold= 7.60 MB upd_req= 4 upd= 40.5 kB amp=11.6x
+  T= 65.5 kB pages=   793 mean=  9.6 kB p95=  8.4 kB max= 65.5 kB cold_req=   793 cold= 7.60 MB upd_req= 4 upd= 70.0 kB amp=20.1x
+  T=131.1 kB pages=   510 mean= 14.9 kB p95=126.1 kB max=131.0 kB cold_req=   510 cold= 7.59 MB upd_req= 4 upd=135.4 kB amp=38.8x
+  T=262.1 kB pages=    33 mean=229.6 kB p95=240.5 kB max=242.7 kB cold_req=    33 cold= 7.58 MB upd_req= 3 upd=471.1 kB amp=135.1x
+  T=524.3 kB pages=    32 mean=236.7 kB p95=242.7 kB max=471.8 kB cold_req=    32 cold= 7.58 MB upd_req= 3 upd=707.4 kB amp=202.9x
+  T= 1.05 MB pages=    30 mean=252.5 kB p95=242.7 kB max=943.1 kB cold_req=    30 cold= 7.58 MB upd_req= 3 upd= 1.18 MB amp=338.0x
+records-50k: blocks=177925 flat=11.98 MB changed=8
+  T=  1.0 kB pages= 29556 mean=   523 B p95=   911 B max=  1.1 kB cold_req= 29556 cold=15.45 MB upd_req= 5 upd=  4.0 kB amp=1.1x
+  T=  2.0 kB pages= 24104 mean=   634 B p95=  1.4 kB max=  2.0 kB cold_req= 24104 cold=15.29 MB upd_req= 5 upd=  5.1 kB amp=1.4x
+  T=  4.1 kB pages= 20183 mean=   752 B p95=  3.8 kB max=  4.1 kB cold_req= 20183 cold=15.18 MB upd_req= 5 upd=  7.0 kB amp=1.9x
+  T=  8.2 kB pages= 12338 mean=  1.2 kB p95=  8.0 kB max=  8.2 kB cold_req= 12338 cold=14.96 MB upd_req= 4 upd= 10.2 kB amp=2.9x
+  T= 16.4 kB pages=  1332 mean= 11.0 kB p95= 16.3 kB max= 16.4 kB cold_req=  1332 cold=14.66 MB upd_req= 4 upd= 31.4 kB amp=8.7x
+  T= 32.8 kB pages=   993 mean= 14.7 kB p95= 18.7 kB max= 32.5 kB cold_req=   993 cold=14.65 MB upd_req= 4 upd= 44.8 kB amp=12.5x
+  T= 65.5 kB pages=   925 mean= 15.8 kB p95= 18.9 kB max= 65.3 kB cold_req=   925 cold=14.64 MB upd_req= 4 upd= 77.1 kB amp=21.5x
+  T=131.1 kB pages=   772 mean= 19.0 kB p95= 19.5 kB max=131.1 kB cold_req=   772 cold=14.64 MB upd_req= 4 upd=141.4 kB amp=39.4x
+  T=262.1 kB pages=   481 mean= 30.4 kB p95=254.4 kB max=262.1 kB cold_req=   481 cold=14.63 MB upd_req= 4 upd=279.5 kB amp=77.9x
+  T=524.3 kB pages=    33 mean=443.0 kB p95=473.3 kB max=475.7 kB cold_req=    33 cold=14.62 MB upd_req= 3 upd=922.3 kB amp=257.0x
+  T= 1.05 MB pages=    32 mean=456.9 kB p95=473.3 kB max=913.9 kB cold_req=    32 cold=14.62 MB upd_req= 3 upd= 1.36 MB amp=379.1x
+vector-1M: blocks=32260 flat=9.00 MB changed=5
+  T=  1.0 kB pages= 32258 mean=   345 B p95=   322 B max=  1.1 kB cold_req= 32258 cold=11.13 MB upd_req= 5 upd=  3.8 kB amp=1.1x
+  T=  2.0 kB pages= 29326 mean=   377 B p95=   322 B max=  2.0 kB cold_req= 29326 cold=11.05 MB upd_req= 5 upd=  4.7 kB amp=1.3x
+  T=  4.1 kB pages= 22488 mean=   483 B p95=   322 B max=  4.0 kB cold_req= 22488 cold=10.86 MB upd_req= 4 upd=  6.4 kB amp=1.8x
+  T=  8.2 kB pages=  8817 mean=  1.2 kB p95=  8.1 kB max=  8.1 kB cold_req=  8817 cold=10.47 MB upd_req= 4 upd= 10.5 kB amp=3.0x
+  T= 16.4 kB pages=   979 mean= 10.5 kB p95= 10.5 kB max= 11.5 kB cold_req=   979 cold=10.25 MB upd_req= 4 upd= 23.3 kB amp=6.6x
+  T= 32.8 kB pages=   917 mean= 11.2 kB p95= 10.5 kB max= 32.4 kB cold_req=   917 cold=10.25 MB upd_req= 4 upd= 44.2 kB amp=12.5x
+  T= 65.5 kB pages=   824 mean= 12.4 kB p95= 10.5 kB max= 63.7 kB cold_req=   824 cold=10.25 MB upd_req= 4 upd= 75.5 kB amp=21.3x
+  T=131.1 kB pages=   638 mean= 16.1 kB p95= 10.5 kB max=126.3 kB cold_req=   638 cold=10.24 MB upd_req= 3 upd=127.7 kB amp=36.0x
+  T=262.1 kB pages=   242 mean= 42.3 kB p95=262.0 kB max=262.0 kB cold_req=   242 cold=10.23 MB upd_req= 3 upd=436.5 kB amp=123.2x
+  T=524.3 kB pages=    31 mean=329.9 kB p95=335.1 kB max=509.2 kB cold_req=    31 cold=10.23 MB upd_req= 3 upd=844.6 kB amp=238.4x
+  T= 1.05 MB pages=    30 mean=340.9 kB p95=335.1 kB max= 1.01 MB cold_req=    30 cold=10.23 MB upd_req= 3 upd= 1.34 MB amp=378.7x
+
+Best byte-target T vs best depth cut, ratio to monolithic
+
+map-262k
+  k= 1.0 kB N=   1  T=262.1 kB pages=    33 upd=471.1 kB     1.6x smaller mono   vs depth d=2: 0.97x better
+  k= 1.0 kB N=   3  T=131.1 kB pages=   510 upd=135.4 kB     3.0x smaller mono   vs depth d=2: 0.98x better
+  k= 1.0 kB N=  10  T= 16.4 kB pages=   994 upd= 24.7 kB     8.0x smaller mono   vs depth d=3: 0.99x better
+  k= 1.0 kB N=  30  T=  8.2 kB pages=  1076 upd= 16.6 kB    21.5x smaller mono   vs depth d=3: 0.98x better
+  k= 1.0 kB N= 100  T=  8.2 kB pages=  1076 upd= 16.6 kB    60.6x smaller mono   vs depth d=3: 0.93x better
+  k= 1.0 kB N=1000  T=  8.2 kB pages=  1076 upd= 16.6 kB   220.0x smaller mono   vs depth d=3: 0.76x better
+  k=10.0 kB N=   1  T=262.1 kB pages=    33 upd=471.1 kB     1.5x smaller mono   vs depth d=2: 0.97x better
+  k=10.0 kB N=   3  T=262.1 kB pages=    33 upd=471.1 kB     2.7x smaller mono   vs depth d=2: 0.93x better
+  k=10.0 kB N=  10  T=262.1 kB pages=    33 upd=471.1 kB     5.5x smaller mono   vs depth d=2: 0.82x better
+  k=10.0 kB N=  30  T=131.1 kB pages=   510 upd=135.4 kB    11.1x smaller mono   vs depth d=2: 0.89x better
+  k=10.0 kB N= 100  T= 16.4 kB pages=   994 upd= 24.7 kB    27.1x smaller mono   vs depth d=3: 0.96x better
+  k=10.0 kB N=1000  T=  8.2 kB pages=  1076 upd= 16.6 kB    86.1x smaller mono   vs depth d=3: 0.90x better
+  k=100.0 kB N=   1  T=262.1 kB pages=    33 upd=471.1 kB     1.1x smaller mono   vs depth d=2: 0.99x better
+  k=100.0 kB N=   3  T=262.1 kB pages=    33 upd=471.1 kB     2.0x smaller mono   vs depth d=2: 0.95x better
+  k=100.0 kB N=  10  T=262.1 kB pages=    33 upd=471.1 kB     3.9x smaller mono   vs depth d=2: 0.88x better
+  k=100.0 kB N=  30  T=262.1 kB pages=    33 upd=471.1 kB     6.0x smaller mono   vs depth d=2: 0.80x better
+  k=100.0 kB N= 100  T=262.1 kB pages=    33 upd=471.1 kB     7.5x smaller mono   vs depth d=2: 0.73x better
+  k=100.0 kB N=1000  T= 16.4 kB pages=   994 upd= 24.7 kB    12.3x smaller mono   vs depth d=3: 0.98x better
+
+records-50k
+  k= 1.0 kB N=   1  T=262.1 kB pages=   481 upd=279.5 kB     1.6x smaller mono   vs depth d=2: 0.98x better
+  k= 1.0 kB N=   3  T= 32.8 kB pages=   993 upd= 44.8 kB     3.0x smaller mono   vs depth d=3: 1.00x better
+  k= 1.0 kB N=  10  T= 32.8 kB pages=   993 upd= 44.8 kB     8.2x smaller mono   vs depth d=3: 0.99x better
+  k= 1.0 kB N=  30  T= 16.4 kB pages=  1332 upd= 31.4 kB    21.8x smaller mono   vs depth d=3: 0.96x better
+  k= 1.0 kB N= 100  T= 16.4 kB pages=  1332 upd= 31.4 kB    62.0x smaller mono   vs depth d=3: 0.92x better
+  k= 1.0 kB N=1000  T=  8.2 kB pages= 12338 upd= 10.2 kB   288.6x smaller mono   vs depth d=3: 0.93x better
+  k=10.0 kB N=   1  T=524.3 kB pages=    33 upd=922.3 kB     1.5x smaller mono   vs depth d=2: 0.97x better
+  k=10.0 kB N=   3  T=524.3 kB pages=    33 upd=922.3 kB     2.7x smaller mono   vs depth d=2: 0.92x better
+  k=10.0 kB N=  10  T=262.1 kB pages=   481 upd=279.5 kB     5.8x smaller mono   vs depth d=2: 0.87x better
+  k=10.0 kB N=  30  T= 32.8 kB pages=   993 upd= 44.8 kB    13.7x smaller mono   vs depth d=3: 1.00x better
+  k=10.0 kB N= 100  T= 32.8 kB pages=   993 upd= 44.8 kB    36.6x smaller mono   vs depth d=3: 0.94x better
+  k=10.0 kB N=1000  T= 16.4 kB pages=  1332 upd= 31.4 kB   120.8x smaller mono   vs depth d=3: 0.85x better
+  k=100.0 kB N=   1  T=524.3 kB pages=    33 upd=922.3 kB     1.3x smaller mono   vs depth d=2: 0.98x better
+  k=100.0 kB N=   3  T=524.3 kB pages=    33 upd=922.3 kB     2.2x smaller mono   vs depth d=2: 0.94x better
+  k=100.0 kB N=  10  T=524.3 kB pages=    33 upd=922.3 kB     4.4x smaller mono   vs depth d=2: 0.85x better
+  k=100.0 kB N=  30  T=524.3 kB pages=    33 upd=922.3 kB     6.9x smaller mono   vs depth d=2: 0.74x better
+  k=100.0 kB N= 100  T=262.1 kB pages=   481 upd=279.5 kB     9.3x smaller mono   vs depth d=2: 0.71x better
+  k=100.0 kB N=1000  T= 32.8 kB pages=   993 upd= 44.8 kB    21.6x smaller mono   vs depth d=3: 0.97x better
+
+vector-1M
+  k= 1.0 kB N=   1  T=262.1 kB pages=   242 upd=436.5 kB     1.6x smaller mono   vs depth d=2: 0.97x better
+  k= 1.0 kB N=   3  T=131.1 kB pages=   638 upd=127.7 kB     3.2x smaller mono   vs depth d=2: 1.00x better
+  k= 1.0 kB N=  10  T= 16.4 kB pages=   979 upd= 23.3 kB     8.6x smaller mono   vs depth d=3: 0.99x better
+  k= 1.0 kB N=  30  T= 16.4 kB pages=   979 upd= 23.3 kB    23.2x smaller mono   vs depth d=3: 0.98x better
+  k= 1.0 kB N= 100  T= 16.4 kB pages=   979 upd= 23.3 kB    65.1x smaller mono   vs depth d=3: 0.93x better
+  k= 1.0 kB N=1000  T=  8.2 kB pages=  8817 upd= 10.5 kB   266.3x smaller mono   vs depth d=3: 0.82x better
+  k=10.0 kB N=   1  T=524.3 kB pages=    31 upd=844.6 kB     1.6x smaller mono   vs depth d=2: 0.96x better
+  k=10.0 kB N=   3  T=524.3 kB pages=    31 upd=844.6 kB     2.7x smaller mono   vs depth d=2: 0.89x better
+  k=10.0 kB N=  10  T=262.1 kB pages=   242 upd=436.5 kB     5.7x smaller mono   vs depth d=2: 0.82x better
+  k=10.0 kB N=  30  T=131.1 kB pages=   638 upd=127.7 kB    13.1x smaller mono   vs depth d=2: 1.01x better
+  k=10.0 kB N= 100  T= 16.4 kB pages=   979 upd= 23.3 kB    34.5x smaller mono   vs depth d=3: 0.97x better
+  k=10.0 kB N=1000  T= 16.4 kB pages=   979 upd= 23.3 kB   108.2x smaller mono   vs depth d=3: 0.88x better
+  k=100.0 kB N=   1  T=524.3 kB pages=    31 upd=844.6 kB     1.3x smaller mono   vs depth d=2: 0.99x better
+  k=100.0 kB N=   3  T=524.3 kB pages=    31 upd=844.6 kB     2.2x smaller mono   vs depth d=2: 0.93x better
+  k=100.0 kB N=  10  T=524.3 kB pages=    31 upd=844.6 kB     4.0x smaller mono   vs depth d=2: 0.81x better
+  k=100.0 kB N=  30  T=524.3 kB pages=    31 upd=844.6 kB     5.9x smaller mono   vs depth d=2: 0.69x better
+  k=100.0 kB N= 100  T=262.1 kB pages=   242 upd=436.5 kB     8.5x smaller mono   vs depth d=2: 0.71x better
+  k=100.0 kB N=1000  T=131.1 kB pages=   638 upd=127.7 kB    18.2x smaller mono   vs depth d=3: 1.04x better
+
+wrote out/pack.csv

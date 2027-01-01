@@ -1,0 +1,11 @@
+# runtime artifacts
+*.log
+*.pid
+*.edn
+*.sock
+.cpcache/
+ndnd.yml
+demo/ndnd2.yml
+out/graph-*.tsv
+node_modules/
+.DS_Store

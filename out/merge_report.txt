@@ -1,0 +1,130 @@
+map-262k: blocks=62654 maxdepth=7
+  d=1 m= 1 pages=     1 mean= 7.57 MB cold_req=     2 cold= 7.57 MB upd_req= 2 upd= 7.57 MB
+  d=1 m= 4 pages=     1 mean= 7.57 MB cold_req=     2 cold= 7.57 MB upd_req= 2 upd= 7.57 MB
+  d=1 m=16 pages=     1 mean= 7.57 MB cold_req=     2 cold= 7.57 MB upd_req= 2 upd= 7.57 MB
+  d=2 m= 1 pages=    32 mean=236.7 kB cold_req=    34 cold= 7.58 MB upd_req= 3 upd=236.6 kB
+  d=2 m= 4 pages=     8 mean=946.9 kB cold_req=    10 cold= 7.58 MB upd_req= 3 upd=941.8 kB
+  d=2 m=16 pages=     2 mean= 3.79 MB cold_req=     4 cold= 7.58 MB upd_req= 3 upd= 3.78 MB
+  d=3 m= 1 pages=  1024 mean=  7.4 kB cold_req=  1058 cold= 7.60 MB upd_req= 4 upd=  9.5 kB
+  d=3 m= 4 pages=   256 mean= 29.7 kB cold_req=   290 cold= 7.64 MB upd_req= 4 upd= 29.8 kB
+  d=3 m=16 pages=    64 mean=118.9 kB cold_req=    98 cold= 7.64 MB upd_req= 4 upd=119.3 kB
+  d=4 m= 1 pages= 32758 mean=   226 B cold_req= 33816 cold= 8.52 MB upd_req= 5 upd=  3.5 kB
+  d=4 m= 4 pages=  8192 mean=  1.1 kB cold_req=  9250 cold= 9.77 MB upd_req= 5 upd=  4.4 kB
+  d=4 m=16 pages=  2048 mean=  4.2 kB cold_req=  3106 cold= 9.72 MB upd_req= 5 upd=  7.1 kB
+  d=5 m= 1 pages= 27832 mean=    63 B cold_req= 61648 cold= 9.30 MB upd_req= 5 upd=  3.5 kB
+  d=5 m= 4 pages= 19002 mean=   153 B cold_req= 52818 cold=10.45 MB upd_req= 5 upd=  3.5 kB
+  d=5 m=16 pages= 18933 mean=   153 B cold_req= 52749 cold=10.45 MB upd_req= 5 upd=  3.5 kB
+  d=6 m= 1 pages=   987 mean=    61 B cold_req= 62635 cold= 9.33 MB upd_req= 5 upd=  3.5 kB
+  d=6 m= 4 pages=   987 mean=   105 B cold_req= 62635 cold= 9.37 MB upd_req= 5 upd=  3.5 kB
+  d=6 m=16 pages=   987 mean=   105 B cold_req= 62635 cold= 9.37 MB upd_req= 5 upd=  3.5 kB
+  d=7 m= 1 pages=    19 mean=    60 B cold_req= 62654 cold= 9.33 MB upd_req= 5 upd=  3.5 kB
+  d=7 m= 4 pages=    19 mean=   104 B cold_req= 62654 cold= 9.33 MB upd_req= 5 upd=  3.5 kB
+  d=7 m=16 pages=    19 mean=   104 B cold_req= 62654 cold= 9.33 MB upd_req= 5 upd=  3.5 kB
+records-50k: blocks=177925 maxdepth=10
+  d=1 m= 1 pages=     1 mean=14.62 MB cold_req=     2 cold=14.62 MB upd_req= 2 upd=14.62 MB
+  d=1 m= 4 pages=     1 mean=14.62 MB cold_req=     2 cold=14.62 MB upd_req= 2 upd=14.62 MB
+  d=1 m=16 pages=     1 mean=14.62 MB cold_req=     2 cold=14.62 MB upd_req= 2 upd=14.62 MB
+  d=2 m= 1 pages=    32 mean=456.8 kB cold_req=    34 cold=14.62 MB upd_req= 3 upd=447.6 kB
+  d=2 m= 4 pages=     8 mean= 1.83 MB cold_req=    10 cold=14.62 MB upd_req= 3 upd= 1.83 MB
+  d=2 m=16 pages=     2 mean= 7.31 MB cold_req=     4 cold=14.62 MB upd_req= 3 upd= 7.29 MB
+  d=3 m= 1 pages=  1024 mean= 14.3 kB cold_req=  1058 cold=14.65 MB upd_req= 4 upd= 19.1 kB
+  d=3 m= 4 pages=   256 mean= 57.2 kB cold_req=   290 cold=14.69 MB upd_req= 4 upd= 56.1 kB
+  d=3 m=16 pages=    64 mean=228.9 kB cold_req=    98 cold=14.69 MB upd_req= 4 upd=229.1 kB
+  d=4 m= 1 pages= 25715 mean=   563 B cold_req= 26773 cold=15.37 MB upd_req= 5 upd=  4.0 kB
+  d=4 m= 4 pages=  6813 mean=  2.3 kB cold_req=  7871 cold=16.35 MB upd_req= 5 upd=  6.7 kB
+  d=4 m=16 pages=  2048 mean=  7.5 kB cold_req=  3106 cold=16.31 MB upd_req= 5 upd= 12.9 kB
+  d=5 m= 1 pages= 48872 mean=   273 B cold_req= 75645 cold=16.74 MB upd_req= 6 upd=  3.5 kB
+  d=5 m= 4 pages= 26208 mean=   584 B cold_req= 52981 cold=18.71 MB upd_req= 6 upd=  4.2 kB
+  d=5 m=16 pages= 25715 mean=   595 B cold_req= 52488 cold=18.70 MB upd_req= 6 upd=  4.2 kB
+  d=6 m= 1 pages= 49960 mean=   255 B cold_req=125605 cold=18.14 MB upd_req= 7 upd=  3.6 kB
+  d=6 m= 4 pages= 48872 mean=   306 B cold_req=124517 cold=20.32 MB upd_req= 7 upd=  3.6 kB
+  d=6 m=16 pages= 48872 mean=   306 B cold_req=124517 cold=20.32 MB upd_req= 7 upd=  3.6 kB
+  d=7 m= 1 pages= 49998 mean=    63 B cold_req=175603 cold=19.54 MB upd_req= 8 upd=  3.6 kB
+  d=7 m= 4 pages= 49960 mean=   107 B cold_req=175565 cold=21.73 MB upd_req= 8 upd=  3.6 kB
+  d=7 m=16 pages= 49960 mean=   107 B cold_req=175565 cold=21.73 MB upd_req= 8 upd=  3.6 kB
+  d=8 m= 1 pages=  2238 mean=    61 B cold_req=177841 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=8 m= 4 pages=  2236 mean=   105 B cold_req=177839 cold=19.70 MB upd_req= 8 upd=  3.6 kB
+  d=8 m=16 pages=  2236 mean=   105 B cold_req=177839 cold=19.70 MB upd_req= 8 upd=  3.6 kB
+  d=9 m= 1 pages=    80 mean=    64 B cold_req=177921 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=9 m= 4 pages=    80 mean=   108 B cold_req=177921 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=9 m=16 pages=    80 mean=   108 B cold_req=177921 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=10 m= 1 pages=     4 mean=    54 B cold_req=177925 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=10 m= 4 pages=     4 mean=    98 B cold_req=177925 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+  d=10 m=16 pages=     4 mean=    98 B cold_req=177925 cold=19.60 MB upd_req= 8 upd=  3.6 kB
+vector-1M: blocks=32260 maxdepth=4
+  d=1 m= 1 pages=     2 mean= 5.11 MB cold_req=     3 cold=10.23 MB upd_req= 2 upd=10.23 MB
+  d=1 m= 4 pages=     1 mean=10.23 MB cold_req=     2 cold=10.23 MB upd_req= 2 upd=10.23 MB
+  d=1 m=16 pages=     1 mean=10.23 MB cold_req=     2 cold=10.23 MB upd_req= 2 upd=10.23 MB
+  d=2 m= 1 pages=    31 mean=329.9 kB cold_req=    34 cold=10.23 MB upd_req= 3 upd=336.2 kB
+  d=2 m= 4 pages=     8 mean= 1.28 MB cold_req=    11 cold=10.23 MB upd_req= 3 upd= 1.34 MB
+  d=2 m=16 pages=     2 mean= 5.11 MB cold_req=     5 cold=10.23 MB upd_req= 3 upd= 5.36 MB
+  d=3 m= 1 pages=   977 mean= 10.5 kB cold_req=  1011 cold=10.25 MB upd_req= 4 upd= 12.6 kB
+  d=3 m= 4 pages=   245 mean= 41.9 kB cold_req=   279 cold=10.29 MB upd_req= 4 upd= 44.2 kB
+  d=3 m=16 pages=    62 mean=165.4 kB cold_req=    96 cold=10.29 MB upd_req= 4 upd=170.2 kB
+  d=4 m= 1 pages= 31249 mean=   322 B cold_req= 32260 cold=11.13 MB upd_req= 5 upd=  3.5 kB
+  d=4 m= 4 pages=  7813 mean=  1.4 kB cold_req=  8824 cold=12.32 MB upd_req= 5 upd=  4.7 kB
+  d=4 m=16 pages=  1954 mean=  5.7 kB cold_req=  2965 cold=12.27 MB upd_req= 5 upd=  9.0 kB
+
+Best (d,m) and gain over the plain depth cut (m=1), per workload/k/N
+
+map-262k
+  k= 1.0 kB N=   1  d= 2 m= 1 page=236.7 kB pages=    32    1.6x smaller mono   gain over m=1:  1.00x
+  k= 1.0 kB N=   3  d= 3 m= 8 page= 59.4 kB pages=   128    3.2x smaller mono   gain over m=1:  1.04x
+  k= 1.0 kB N=  10  d= 3 m= 4 page= 29.7 kB pages=   256    8.6x smaller mono   gain over m=1:  1.06x
+  k= 1.0 kB N=  30  d= 3 m= 2 page= 14.9 kB pages=   512   22.7x smaller mono   gain over m=1:  1.03x
+  k= 1.0 kB N= 100  d= 3 m= 1 page=  7.4 kB pages=  1024   65.0x smaller mono   gain over m=1:  1.00x
+  k= 1.0 kB N=1000  d= 3 m= 1 page=  7.4 kB pages=  1024  290.6x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=   1  d= 2 m= 1 page=236.7 kB pages=    32    1.6x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=   3  d= 2 m= 1 page=236.7 kB pages=    32    3.0x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=  10  d= 3 m=16 page=118.9 kB pages=    64    6.9x smaller mono   gain over m=1:  1.04x
+  k=10.0 kB N=  30  d= 3 m= 8 page= 59.4 kB pages=   128   16.3x smaller mono   gain over m=1:  1.30x
+  k=10.0 kB N= 100  d= 3 m= 4 page= 29.7 kB pages=   256   37.2x smaller mono   gain over m=1:  1.32x
+  k=10.0 kB N=1000  d= 3 m= 1 page=  7.4 kB pages=  1024   95.4x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=   1  d= 2 m= 4 page=946.9 kB pages=     8    1.3x smaller mono   gain over m=1:  1.17x
+  k=100.0 kB N=   3  d= 2 m= 2 page=473.5 kB pages=    16    2.2x smaller mono   gain over m=1:  1.08x
+  k=100.0 kB N=  10  d= 2 m= 1 page=236.7 kB pages=    32    4.4x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=  30  d= 2 m= 1 page=236.7 kB pages=    32    7.5x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N= 100  d= 2 m= 1 page=236.7 kB pages=    32   10.2x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=1000  d= 3 m= 4 page= 29.7 kB pages=   256   14.0x smaller mono   gain over m=1:  1.12x
+
+records-50k
+  k= 1.0 kB N=   1  d= 3 m= 8 page=114.5 kB pages=   128    1.6x smaller mono   gain over m=1:  1.01x
+  k= 1.0 kB N=   3  d= 3 m= 4 page= 57.2 kB pages=   256    3.2x smaller mono   gain over m=1:  1.04x
+  k= 1.0 kB N=  10  d= 3 m= 2 page= 28.6 kB pages=   512    8.5x smaller mono   gain over m=1:  1.02x
+  k= 1.0 kB N=  30  d= 3 m= 2 page= 28.6 kB pages=   512   22.9x smaller mono   gain over m=1:  1.01x
+  k= 1.0 kB N= 100  d= 3 m= 1 page= 14.3 kB pages=  1024   67.2x smaller mono   gain over m=1:  1.00x
+  k= 1.0 kB N=1000  d= 4 m= 8 page=  4.2 kB pages=  3701  340.1x smaller mono   gain over m=1:  1.10x
+  k=10.0 kB N=   1  d= 2 m= 1 page=456.8 kB pages=    32    1.6x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=   3  d= 2 m= 1 page=456.8 kB pages=    32    2.9x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=  10  d= 3 m= 8 page=114.5 kB pages=   128    7.4x smaller mono   gain over m=1:  1.10x
+  k=10.0 kB N=  30  d= 3 m= 4 page= 57.2 kB pages=   256   18.2x smaller mono   gain over m=1:  1.32x
+  k=10.0 kB N= 100  d= 3 m= 2 page= 28.6 kB pages=   512   44.7x smaller mono   gain over m=1:  1.15x
+  k=10.0 kB N=1000  d= 3 m= 1 page= 14.3 kB pages=  1024  142.3x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=   1  d= 2 m= 2 page=913.7 kB pages=    16    1.4x smaller mono   gain over m=1:  1.06x
+  k=100.0 kB N=   3  d= 2 m= 2 page=913.7 kB pages=    16    2.4x smaller mono   gain over m=1:  1.01x
+  k=100.0 kB N=  10  d= 2 m= 1 page=456.8 kB pages=    32    5.2x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=  30  d= 2 m= 1 page=456.8 kB pages=    32    9.3x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N= 100  d= 3 m= 8 page=114.5 kB pages=   128   14.7x smaller mono   gain over m=1:  1.12x
+  k=100.0 kB N=1000  d= 3 m= 2 page= 28.6 kB pages=   512   24.2x smaller mono   gain over m=1:  1.08x
+
+vector-1M
+  k= 1.0 kB N=   1  d= 3 m= 8 page= 83.4 kB pages=   123    1.7x smaller mono   gain over m=1:  1.01x
+  k= 1.0 kB N=   3  d= 3 m= 4 page= 41.9 kB pages=   245    3.4x smaller mono   gain over m=1:  1.05x
+  k= 1.0 kB N=  10  d= 3 m= 4 page= 41.9 kB pages=   245    9.0x smaller mono   gain over m=1:  1.03x
+  k= 1.0 kB N=  30  d= 3 m= 2 page= 21.0 kB pages=   489   24.0x smaller mono   gain over m=1:  1.01x
+  k= 1.0 kB N= 100  d= 3 m= 1 page= 10.5 kB pages=   977   70.3x smaller mono   gain over m=1:  1.00x
+  k= 1.0 kB N=1000  d= 3 m= 1 page= 10.5 kB pages=   977  323.0x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=   1  d= 2 m= 1 page=329.9 kB pages=    31    1.6x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=   3  d= 2 m= 1 page=329.9 kB pages=    31    3.1x smaller mono   gain over m=1:  1.00x
+  k=10.0 kB N=  10  d= 3 m= 8 page= 83.4 kB pages=   123    7.6x smaller mono   gain over m=1:  1.08x
+  k=10.0 kB N=  30  d= 3 m= 4 page= 41.9 kB pages=   245   17.9x smaller mono   gain over m=1:  1.38x
+  k=10.0 kB N= 100  d= 3 m= 4 page= 41.9 kB pages=   245   42.3x smaller mono   gain over m=1:  1.19x
+  k=10.0 kB N=1000  d= 3 m= 1 page= 10.5 kB pages=   977  123.6x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=   1  d= 2 m= 4 page= 1.28 MB pages=     8    1.4x smaller mono   gain over m=1:  1.10x
+  k=100.0 kB N=   3  d= 2 m= 2 page=639.2 kB pages=    16    2.4x smaller mono   gain over m=1:  1.03x
+  k=100.0 kB N=  10  d= 2 m= 1 page=329.9 kB pages=    31    5.0x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N=  30  d= 2 m= 1 page=329.9 kB pages=    31    8.6x smaller mono   gain over m=1:  1.00x
+  k=100.0 kB N= 100  d= 3 m= 8 page= 83.4 kB pages=   123   12.3x smaller mono   gain over m=1:  1.04x
+  k=100.0 kB N=1000  d= 3 m= 4 page= 41.9 kB pages=   245   18.9x smaller mono   gain over m=1:  1.09x
+
+wrote out/merge.csv

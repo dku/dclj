@@ -1,0 +1,156 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  body { margin:0; font-family: var(--font-sans, system-ui, sans-serif); color: var(--foreground); background:transparent; }
+  h3 { font-size:15px; font-weight:600; margin:0 0 2px; }
+  h4 { font-size:13px; font-weight:600; margin:14px 0 0; }
+  p  { font-size:12px; color:var(--muted-foreground); margin:0 0 10px; }
+  table { border-collapse:collapse; font-size:12px; width:100%; margin-top:10px; }
+  th, td { padding:5px 8px; border-bottom:1px solid var(--border); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { color:var(--muted-foreground); font-weight:500; }
+  .legend { font-size:11px; color:var(--muted-foreground); margin:2px 0 8px; }
+  .legend span { margin-right:10px; }
+  .good { color: #16a34a; }
+  .bad { color: #dc2626; }
+</style></head>
+<body>
+  <h3>Which block size wins, as a function of request cost and update frequency</h3>
+  <p>d is the cut depth below the root: d=0 is one block per trie node, d=1 is one giant block, intermediate d packs a subtree into one block. k is how many bytes one Interest/Data exchange is worth. N is updates per cold fetch. Lower is better; below 1.0 beats resending the value.</p>
+  <div class="panel"><h4>map-262k</h4><svg viewBox="0 0 900 300" width="100%">
+<line x1="70" y1="254.0" x2="750" y2="254.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="258.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.0001x</text>
+<line x1="70" y1="221.7" x2="750" y2="221.7" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="225.7" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.001x</text>
+<line x1="70" y1="189.4" x2="750" y2="189.4" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="193.4" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.01x</text>
+<line x1="70" y1="157.1" x2="750" y2="157.1" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="161.1" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.1x</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="128.9" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1x</text>
+<line x1="70" y1="92.6" x2="750" y2="92.6" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="96.6" text-anchor="end" font-size="11" fill="var(--muted-foreground)">10x</text>
+<line x1="70" y1="60.3" x2="750" y2="60.3" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="64.3" text-anchor="end" font-size="11" fill="var(--muted-foreground)">100x</text>
+<line x1="70" y1="28.0" x2="750" y2="28.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="32.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1000x</text>
+<text x="70.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">0</text>
+<text x="240.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1</text>
+<text x="410.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">2</text>
+<text x="580.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">3</text>
+<text x="750.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">4</text>
+<text x="410" y="294" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">cut depth d (0 = one block per node, larger = bigger subtrees per block)</text>
+<text transform="translate(18,141) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">total cost vs resend, N=10</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--destructive, #ef4444)" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
+<text x="756" y="128.9" font-size="10" fill="var(--muted-foreground)">break-even</text>
+<polyline points="70.0,124.6 240.0,122.6 410.0,152.3 580.0,154.1 750.0,132.1" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+<circle cx="70.0" cy="124.6" r="3" fill="var(--accent)"/>
+<circle cx="240.0" cy="122.6" r="3" fill="var(--accent)"/>
+<circle cx="410.0" cy="152.3" r="3" fill="var(--accent)"/>
+<circle cx="580.0" cy="154.1" r="3" fill="var(--accent)"/>
+<circle cx="750.0" cy="132.1" r="3" fill="var(--accent)"/>
+<polyline points="70.0,94.1 240.0,122.6 410.0,151.5 580.0,143.6 750.0,102.6" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="70.0" cy="94.1" r="3" fill="#7c3aed"/>
+<circle cx="240.0" cy="122.6" r="3" fill="#7c3aed"/>
+<circle cx="410.0" cy="151.5" r="3" fill="#7c3aed"/>
+<circle cx="580.0" cy="143.6" r="3" fill="#7c3aed"/>
+<circle cx="750.0" cy="102.6" r="3" fill="#7c3aed"/>
+<polyline points="70.0,62.2 240.0,122.4 410.0,145.6 580.0,118.0 750.0,70.8" fill="none" stroke="var(--foreground)" stroke-width="2.2"/>
+<circle cx="70.0" cy="62.2" r="3" fill="var(--foreground)"/>
+<circle cx="240.0" cy="122.4" r="3" fill="var(--foreground)"/>
+<circle cx="410.0" cy="145.6" r="3" fill="var(--foreground)"/>
+<circle cx="580.0" cy="118.0" r="3" fill="var(--foreground)"/>
+<circle cx="750.0" cy="70.8" r="3" fill="var(--foreground)"/>
+</svg><div class="legend"><span style="color:var(--accent)">&#9632; k=1 kB</span> <span style="color:#7c3aed">&#9632; k=10 kB</span> <span style="color:var(--foreground)">&#9632; k=100 kB</span> &nbsp; (k = bytes one request is worth; N = 10 updates per cold fetch)</div></div>
+<div class="panel"><h4>records-50k</h4><svg viewBox="0 0 900 300" width="100%">
+<line x1="70" y1="254.0" x2="750" y2="254.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="258.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.0001x</text>
+<line x1="70" y1="221.7" x2="750" y2="221.7" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="225.7" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.001x</text>
+<line x1="70" y1="189.4" x2="750" y2="189.4" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="193.4" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.01x</text>
+<line x1="70" y1="157.1" x2="750" y2="157.1" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="161.1" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.1x</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="128.9" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1x</text>
+<line x1="70" y1="92.6" x2="750" y2="92.6" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="96.6" text-anchor="end" font-size="11" fill="var(--muted-foreground)">10x</text>
+<line x1="70" y1="60.3" x2="750" y2="60.3" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="64.3" text-anchor="end" font-size="11" fill="var(--muted-foreground)">100x</text>
+<line x1="70" y1="28.0" x2="750" y2="28.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="32.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1000x</text>
+<text x="70.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">0</text>
+<text x="240.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1</text>
+<text x="410.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">2</text>
+<text x="580.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">3</text>
+<text x="750.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">4</text>
+<text x="410" y="294" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">cut depth d (0 = one block per node, larger = bigger subtrees per block)</text>
+<text transform="translate(18,141) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">total cost vs resend, N=10</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--destructive, #ef4444)" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
+<text x="756" y="128.9" font-size="10" fill="var(--muted-foreground)">break-even</text>
+<polyline points="70.0,119.2 240.0,122.1 410.0,151.9 580.0,154.5 750.0,140.8" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+<circle cx="70.0" cy="119.2" r="3" fill="var(--accent)"/>
+<circle cx="240.0" cy="122.1" r="3" fill="var(--accent)"/>
+<circle cx="410.0" cy="151.9" r="3" fill="var(--accent)"/>
+<circle cx="580.0" cy="154.5" r="3" fill="var(--accent)"/>
+<circle cx="750.0" cy="140.8" r="3" fill="var(--accent)"/>
+<polyline points="70.0,88.2 240.0,122.1 410.0,151.5 580.0,147.7 750.0,114.1" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="70.0" cy="88.2" r="3" fill="#7c3aed"/>
+<circle cx="240.0" cy="122.1" r="3" fill="#7c3aed"/>
+<circle cx="410.0" cy="151.5" r="3" fill="#7c3aed"/>
+<circle cx="580.0" cy="147.7" r="3" fill="#7c3aed"/>
+<circle cx="750.0" cy="114.1" r="3" fill="#7c3aed"/>
+<polyline points="70.0,56.2 240.0,122.0 410.0,148.0 580.0,125.8 750.0,82.6" fill="none" stroke="var(--foreground)" stroke-width="2.2"/>
+<circle cx="70.0" cy="56.2" r="3" fill="var(--foreground)"/>
+<circle cx="240.0" cy="122.0" r="3" fill="var(--foreground)"/>
+<circle cx="410.0" cy="148.0" r="3" fill="var(--foreground)"/>
+<circle cx="580.0" cy="125.8" r="3" fill="var(--foreground)"/>
+<circle cx="750.0" cy="82.6" r="3" fill="var(--foreground)"/>
+</svg><div class="legend"><span style="color:var(--accent)">&#9632; k=1 kB</span> <span style="color:#7c3aed">&#9632; k=10 kB</span> <span style="color:var(--foreground)">&#9632; k=100 kB</span> &nbsp; (k = bytes one request is worth; N = 10 updates per cold fetch)</div></div>
+<div class="panel"><h4>vector-1M</h4><svg viewBox="0 0 900 300" width="100%">
+<line x1="70" y1="254.0" x2="750" y2="254.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="258.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.0001x</text>
+<line x1="70" y1="221.7" x2="750" y2="221.7" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="225.7" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.001x</text>
+<line x1="70" y1="189.4" x2="750" y2="189.4" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="193.4" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.01x</text>
+<line x1="70" y1="157.1" x2="750" y2="157.1" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="161.1" text-anchor="end" font-size="11" fill="var(--muted-foreground)">0.1x</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="128.9" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1x</text>
+<line x1="70" y1="92.6" x2="750" y2="92.6" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="96.6" text-anchor="end" font-size="11" fill="var(--muted-foreground)">10x</text>
+<line x1="70" y1="60.3" x2="750" y2="60.3" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="64.3" text-anchor="end" font-size="11" fill="var(--muted-foreground)">100x</text>
+<line x1="70" y1="28.0" x2="750" y2="28.0" stroke="var(--border)" stroke-width="1"/>
+<text x="60" y="32.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1000x</text>
+<text x="70.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">0</text>
+<text x="240.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1</text>
+<text x="410.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">2</text>
+<text x="580.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">3</text>
+<text x="750.0" y="272" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">4</text>
+<text x="410" y="294" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">cut depth d (0 = one block per node, larger = bigger subtrees per block)</text>
+<text transform="translate(18,141) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">total cost vs resend, N=10</text>
+<line x1="70" y1="124.9" x2="750" y2="124.9" stroke="var(--destructive, #ef4444)" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
+<text x="756" y="128.9" font-size="10" fill="var(--muted-foreground)">break-even</text>
+<polyline points="70.0,136.4 240.0,123.1 410.0,152.6 580.0,155.1 750.0,136.4" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+<circle cx="70.0" cy="136.4" r="3" fill="var(--accent)"/>
+<circle cx="240.0" cy="123.1" r="3" fill="var(--accent)"/>
+<circle cx="410.0" cy="152.6" r="3" fill="var(--accent)"/>
+<circle cx="580.0" cy="155.1" r="3" fill="var(--accent)"/>
+<circle cx="750.0" cy="136.4" r="3" fill="var(--accent)"/>
+<polyline points="70.0,107.8 240.0,123.1 410.0,152.1 580.0,146.7 750.0,107.8" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="70.0" cy="107.8" r="3" fill="#7c3aed"/>
+<circle cx="240.0" cy="123.1" r="3" fill="#7c3aed"/>
+<circle cx="410.0" cy="152.1" r="3" fill="#7c3aed"/>
+<circle cx="580.0" cy="146.7" r="3" fill="#7c3aed"/>
+<circle cx="750.0" cy="107.8" r="3" fill="#7c3aed"/>
+<polyline points="70.0,76.1 240.0,122.9 410.0,147.4 580.0,122.9 750.0,76.1" fill="none" stroke="var(--foreground)" stroke-width="2.2"/>
+<circle cx="70.0" cy="76.1" r="3" fill="var(--foreground)"/>
+<circle cx="240.0" cy="122.9" r="3" fill="var(--foreground)"/>
+<circle cx="410.0" cy="147.4" r="3" fill="var(--foreground)"/>
+<circle cx="580.0" cy="122.9" r="3" fill="var(--foreground)"/>
+<circle cx="750.0" cy="76.1" r="3" fill="var(--foreground)"/>
+</svg><div class="legend"><span style="color:var(--accent)">&#9632; k=1 kB</span> <span style="color:#7c3aed">&#9632; k=10 kB</span> <span style="color:var(--foreground)">&#9632; k=100 kB</span> &nbsp; (k = bytes one request is worth; N = 10 updates per cold fetch)</div></div>
+  <table><tr><th>workload</th><th>k</th><th>N=1</th><th>N=3</th><th>N=10</th><th>N=30</th><th>N=100</th><th>N=1000</th></tr><tr><td>map-262k</td><td>1.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 3x smaller</td><td class="good">d=3 · 8x smaller</td><td class="good">d=3 · 22x smaller</td><td class="good">d=3 · 65x smaller</td><td class="good">d=3 · 291x smaller</td></tr><tr><td>map-262k</td><td>10.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 3x smaller</td><td class="good">d=2 · 7x smaller</td><td class="good">d=2 · 13x smaller</td><td class="good">d=3 · 28x smaller</td><td class="good">d=3 · 95x smaller</td></tr><tr><td>map-262k</td><td>100.0 kB</td><td class="good">d=2 · 1x smaller</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 4x smaller</td><td class="good">d=2 · 7x smaller</td><td class="good">d=2 · 10x smaller</td><td class="good">d=3 · 13x smaller</td></tr><tr><td>records-50k</td><td>1.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=3 · 3x smaller</td><td class="good">d=3 · 8x smaller</td><td class="good">d=3 · 23x smaller</td><td class="good">d=3 · 67x smaller</td><td class="good">d=3 · 309x smaller</td></tr><tr><td>records-50k</td><td>10.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 3x smaller</td><td class="good">d=2 · 7x smaller</td><td class="good">d=3 · 14x smaller</td><td class="good">d=3 · 39x smaller</td><td class="good">d=3 · 142x smaller</td></tr><tr><td>records-50k</td><td>100.0 kB</td><td class="good">d=2 · 1x smaller</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 5x smaller</td><td class="good">d=2 · 9x smaller</td><td class="good">d=2 · 13x smaller</td><td class="good">d=3 · 22x smaller</td></tr><tr><td>vector-1M</td><td>1.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 3x smaller</td><td class="good">d=3 · 9x smaller</td><td class="good">d=3 · 24x smaller</td><td class="good">d=3 · 70x smaller</td><td class="good">d=3 · 323x smaller</td></tr><tr><td>vector-1M</td><td>10.0 kB</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 3x smaller</td><td class="good">d=2 · 7x smaller</td><td class="good">d=2 · 13x smaller</td><td class="good">d=3 · 36x smaller</td><td class="good">d=3 · 124x smaller</td></tr><tr><td>vector-1M</td><td>100.0 kB</td><td class="good">d=2 · 1x smaller</td><td class="good">d=2 · 2x smaller</td><td class="good">d=2 · 5x smaller</td><td class="good">d=2 · 9x smaller</td><td class="good">d=2 · 12x smaller</td><td class="good">d=3 · 17x smaller</td></tr></table>
+</body></html>

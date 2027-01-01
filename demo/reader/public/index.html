@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>dclj three-node demo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    body { margin: 0; padding: 1rem; max-width: 56rem; }
+    h1 { font-size: 1.1rem; }
+    .muted { opacity: 0.65; }
+    #status { font-weight: bold; }
+    #status[data-state="ok"] { color: #2e8b57; }
+    #status[data-state="error"] { color: #c0392b; }
+    #log {
+      white-space: pre-wrap;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      background: color-mix(in srgb, var(--card, #fff) 60%, transparent);
+      border: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+      border-radius: 6px;
+      padding: 0.7rem;
+      max-height: 60vh;
+      overflow-y: auto;
+    }
+    table { border-collapse: collapse; margin: 0.8rem 0; font-size: 0.85rem; }
+    th, td { border: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding: 0.25rem 0.6rem; text-align: right; }
+    td:first-child, th:first-child, td:nth-child(2), th:nth-child(2) { text-align: left; }
+    button { font: inherit; padding: 0.3rem 0.8rem; cursor: pointer; }
+    button:disabled { cursor: wait; opacity: 0.5; }
+  </style>
+</head>
+<body>
+  <h1>dclj/1 three-node demo <span class="muted">(browser → fw2 → fw1 → producer)</span></h1>
+  <p>
+    status: <span id="status">connecting…</span>
+    <span class="muted">ws: <span id="ws-url"></span></span>
+  </p>
+  <button id="run" disabled>Read :k200000 (first run = cold, next = warm)</button>
+  <table id="runs">
+    <thead><tr><th>run</th><th>mode</th><th>Interests</th><th>bytes</th><th>ms</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <div id="log"></div>
+  <script type="module" src="bundle.js?v=20261231-3"></script>
+</body>
+</html>

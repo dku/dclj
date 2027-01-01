@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "profile": "ndn-flic/1",
+  "rootName": "/dclj/m/dku/demo/index/v1/seg=1",
+  "rootDigest": "6d6d8b2d26b41e760c459d10055455c0290b891018c39f091c111c9dca1f5e31",
+  "dataSize": 49152,
+  "chunkSize": 8192,
+  "naming": "segmented",
+  "dataPrefix": "/dclj/m/dku/demo/index/v1/d",
+  "manifestPrefix": "/dclj/m/dku/demo/index/v1",
+  "dataCount": 6,
+  "manifestCount": 1
+}

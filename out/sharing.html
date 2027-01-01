@@ -1,0 +1,127 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  body { margin:0; font-family: var(--font-sans, system-ui, sans-serif); color: var(--foreground); background: transparent; }
+  h3 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  p  { font-size: 12px; color: var(--muted-foreground); margin: 0 0 14px; }
+  .panel { margin-bottom: 22px; }
+  table { border-collapse: collapse; font-size: 12px; width: 100%; margin-top: 6px; }
+  th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--border); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted-foreground); font-weight: 500; }
+  .legend { font-size: 11px; color: var(--muted-foreground); margin-top: 4px; }
+</style></head>
+<body>
+  <div class="panel">
+    <h3>One update, structural sync vs. whole-value resend</h3>
+    <p>Every point is one changed key in a persistent map or vector, addressed by SHA-256 at trie-node granularity. Above the dotted line the network transfer is smaller than resending the value.</p>
+    <svg viewBox="0 0 900 320" width="100%" role="img">
+<line x1="64" y1="274.0" x2="770" y2="274.0" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="278.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1x</text>
+<line x1="64" y1="224.4" x2="770" y2="224.4" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="228.4" text-anchor="end" font-size="11" fill="var(--muted-foreground)">10x</text>
+<line x1="64" y1="174.8" x2="770" y2="174.8" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="178.8" text-anchor="end" font-size="11" fill="var(--muted-foreground)">100x</text>
+<line x1="64" y1="125.2" x2="770" y2="125.2" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="129.2" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1,000x</text>
+<line x1="64" y1="75.6" x2="770" y2="75.6" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="79.6" text-anchor="end" font-size="11" fill="var(--muted-foreground)">10,000x</text>
+<line x1="64" y1="26.0" x2="770" y2="26.0" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="30.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">100,000x</text>
+<line x1="116.0" y1="26" x2="116.0" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="116.0" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">10</text>
+<line x1="246.8" y1="26" x2="246.8" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="246.8" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">100</text>
+<line x1="377.6" y1="26" x2="377.6" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="377.6" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1k</text>
+<line x1="508.4" y1="26" x2="508.4" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="508.4" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">10k</text>
+<line x1="639.2" y1="26" x2="639.2" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="639.2" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">100k</text>
+<line x1="770.0" y1="26" x2="770.0" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="770.0" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1M</text>
+<line x1="64" y1="274" x2="770" y2="274" stroke="var(--muted-foreground)" stroke-width="1"/>
+<text x="417" y="314" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">entries in the value (log)</text>
+<text transform="translate(16,150) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">bytes saved per update vs resending it all</text>
+<line x1="64" y1="274.0" x2="770" y2="274.0" stroke="var(--destructive, #ef4444)" stroke-width="1" stroke-dasharray="5 4" opacity="0.55"/>
+<text x="776" y="278.0" font-size="10" fill="var(--muted-foreground)">break-even</text>
+<line x1="64" y1="224.4" x2="770" y2="224.4" stroke="var(--destructive, #ef4444)" stroke-width="1" stroke-dasharray="5 4" opacity="0.55"/>
+<text x="776" y="228.4" font-size="10" fill="var(--muted-foreground)">10x</text>
+<polyline points="64.0,274.0 103.4,274.0 142.7,274.0 182.1,274.0 221.5,266.8 300.2,241.4 379.0,220.1 457.7,194.1 536.5,165.9 615.2,140.1 694.0,112.0" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+<circle cx="64.0" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="103.4" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="142.7" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="182.1" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="221.5" cy="266.8" r="3" fill="var(--accent)"/>
+<circle cx="300.2" cy="241.4" r="3" fill="var(--accent)"/>
+<circle cx="379.0" cy="220.1" r="3" fill="var(--accent)"/>
+<circle cx="457.7" cy="194.1" r="3" fill="var(--accent)"/>
+<circle cx="536.5" cy="165.9" r="3" fill="var(--accent)"/>
+<circle cx="615.2" cy="140.1" r="3" fill="var(--accent)"/>
+<circle cx="694.0" cy="112.0" r="3" fill="var(--accent)"/>
+<circle cx="639.2" cy="131.9" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="639.2" cy="131.7" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="599.8" cy="99.2" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="599.8" cy="98.4" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="770.0" cy="56.6" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="770.0" cy="105.1" r="4" fill="var(--foreground)" opacity="0.85"/>
+<circle cx="408.7" cy="180.7" r="4" fill="var(--foreground)" opacity="0.85"/>
+<text x="762.0" y="46.6" text-anchor="end" font-size="10" fill="var(--foreground)">vector, tail</text>
+<text x="607.8" y="88.4" text-anchor="start" font-size="10" fill="var(--foreground)">200 updates</text>
+<text x="591.8" y="117.2" text-anchor="end" font-size="10" fill="var(--foreground)">records, one field</text>
+<text x="778.0" y="123.1" text-anchor="start" font-size="10" fill="var(--foreground)">vector, middle</text>
+<text x="647.2" y="161.7" text-anchor="start" font-size="10" fill="var(--foreground)">map 100k, dissoc</text>
+<text x="631.2" y="161.9" text-anchor="end" font-size="10" fill="var(--foreground)">map 100k, insert</text>
+<text x="400.7" y="170.7" text-anchor="end" font-size="10" fill="var(--foreground)">nested tree, one leaf</text>
+</svg>
+  </div>
+  <div class="panel">
+    <h3>Storage and manifest overhead</h3>
+    <p>Sum of all block bytes, including 32-byte child hashes, divided by a flat canonical serialisation of the same value.</p>
+    <svg viewBox="0 0 900 320" width="100%" role="img">
+<line x1="64" y1="274.0" x2="770" y2="274.0" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="278.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1.00x</text>
+<line x1="64" y1="194.2" x2="770" y2="194.2" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="198.2" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1.25x</text>
+<line x1="64" y1="128.9" x2="770" y2="128.9" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="132.9" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1.50x</text>
+<line x1="64" y1="73.8" x2="770" y2="73.8" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="77.8" text-anchor="end" font-size="11" fill="var(--muted-foreground)">1.75x</text>
+<line x1="64" y1="26.0" x2="770" y2="26.0" stroke="var(--border)" stroke-width="1"/>
+<text x="54" y="30.0" text-anchor="end" font-size="11" fill="var(--muted-foreground)">2.00x</text>
+<line x1="116.0" y1="26" x2="116.0" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="116.0" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">10</text>
+<line x1="246.8" y1="26" x2="246.8" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="246.8" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">100</text>
+<line x1="377.6" y1="26" x2="377.6" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="377.6" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1k</text>
+<line x1="508.4" y1="26" x2="508.4" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="508.4" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">10k</text>
+<line x1="639.2" y1="26" x2="639.2" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="639.2" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">100k</text>
+<line x1="770.0" y1="26" x2="770.0" y2="274" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 4"/>
+<text x="770.0" y="292" text-anchor="middle" font-size="11" fill="var(--muted-foreground)">1M</text>
+<line x1="64" y1="274" x2="770" y2="274" stroke="var(--muted-foreground)" stroke-width="1"/>
+<text x="417" y="314" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">entries in the value (log)</text>
+<text transform="translate(16,150) rotate(-90)" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">stored bytes / serialised value</text>
+<polyline points="64.0,274.0 103.4,274.0 142.7,114.9 182.1,26.0 221.5,38.7 300.2,133.7 379.0,26.0 457.7,101.4 536.5,101.4 615.2,48.1 694.0,141.1" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+<circle cx="64.0" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="103.4" cy="274.0" r="3" fill="var(--accent)"/>
+<circle cx="142.7" cy="114.9" r="3" fill="var(--accent)"/>
+<circle cx="182.1" cy="26.0" r="3" fill="var(--accent)"/>
+<circle cx="221.5" cy="38.7" r="3" fill="var(--accent)"/>
+<circle cx="300.2" cy="133.7" r="3" fill="var(--accent)"/>
+<circle cx="379.0" cy="26.0" r="3" fill="var(--accent)"/>
+<circle cx="457.7" cy="101.4" r="3" fill="var(--accent)"/>
+<circle cx="536.5" cy="101.4" r="3" fill="var(--accent)"/>
+<circle cx="615.2" cy="48.1" r="3" fill="var(--accent)"/>
+<circle cx="694.0" cy="141.1" r="3" fill="var(--accent)"/>
+<line x1="64" y1="274.0" x2="770" y2="274.0" stroke="var(--muted-foreground)" stroke-width="1" stroke-dasharray="5 4" opacity="0.6"/>
+<text x="776" y="278.0" font-size="10" fill="var(--muted-foreground)">no overhead</text>
+</svg>
+  </div>
+  <table>
+    <tr><th>workload</th><th>entries</th><th>structure</th><th>changed blocks</th><th>changed bytes</th><th>saved</th><th>overhead</th></tr>
+    <tr><td>flat-map-262144</td><td>262,144</td><td>9.33 MB</td><td>5</td><td>3.5 kB</td><td>1848x</td><td>1.45x</td></tr><tr><td>flat-map-100k</td><td>100,000</td><td>4.03 MB</td><td>5</td><td>3.3 kB</td><td>734x</td><td>1.69x</td></tr><tr><td>records-50k</td><td>50,000</td><td>19.60 MB</td><td>8</td><td>3.6 kB</td><td>3337x</td><td>1.64x</td></tr><tr><td>records-50k-batch200</td><td>50,000</td><td>20.29 MB</td><td>1609</td><td>689.2 kB</td><td>3476x</td><td>1.69x</td></tr><tr><td>vector-1M</td><td>1,000,000</td><td>11.13 MB</td><td>2</td><td>372 B</td><td>24194x</td><td>1.24x</td></tr><tr><td>vector-1M</td><td>1,000,000</td><td>11.13 MB</td><td>5</td><td>3.5 kB</td><td>2540x</td><td>1.24x</td></tr><tr><td>nested-tree</td><td>1,728</td><td>200.7 kB</td><td>7</td><td>2.4 kB</td><td>76x</td><td>1.12x</td></tr>
+  </table>
+</body></html>
